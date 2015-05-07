@@ -1,1 +1,0 @@
-This page is for the graphical profile
