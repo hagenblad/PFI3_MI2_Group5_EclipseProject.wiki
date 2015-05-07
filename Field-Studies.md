@@ -1,1 +1,6 @@
-Field Studies will be posted here.
+Interviews
+
+The people we interviewed have experience with online games, such as DoTA, Counter Strike and Hearthstone. They sometimes experience lag during online games which impact their experience in various degrees. For example, in first person shooters (fps) and multiplayer online battle arenas (moba), lagging can impact your reaction time, costing you the game.
+If you lag, you generally think it’s boring and unfair, and can feel disappointed. If your enemies lag however, no one hesitates to take advantage of the situation.
+Regarding Pong, our interviews showed that it’s kind of hard to control the paddle using swipes on the mobile screen, and that movement delay impacts your timing when moving the paddle.
+We got some ideas on how to improve the base game. Obstacles on the stage, more than one ball, or that having less points gives you a handicap of some sort. One person said that if we made it a “Facebook game”, we could divide the game into stages, and send messages to your friends when you cleared a stage.
