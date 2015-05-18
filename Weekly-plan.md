@@ -1,6 +1,9 @@
 1. Structure the code
     - Clean the code and crate atleast a new class so that we dont need to call all methods in the         drawPanel class.
 
+1.5 Game sequence 
+    - Create a start, idle and end in the android app.
+
 2. Game panel collision
    - Optimise the game panel and correct the collision.
 
