@@ -7,7 +7,7 @@
 2. Game panel collision
    - Optimise the game panel and correct the collision.
 
-3. Optimise the fullscreen
+//3. Optimise the fullscreen - pushed this to bugfixing-week.
    - Right now the game runs differently on different screens.
 
 4. Add lives
