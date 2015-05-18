@@ -1,4 +1,4 @@
-**How does a player join a game?**
+**How does a player join a game?**/n
 Players join the game by loging in and choosing a name on the app
 
 **How is a choice made between having a game of two or more players?**
