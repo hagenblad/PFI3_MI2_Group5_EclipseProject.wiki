@@ -1,4 +1,4 @@
-**How does a player join a game?
+**How does a player join a game?**
 
 Players join the game by loging in and choosing a name on the app
 
