@@ -11,6 +11,8 @@
         Can a player re-join if defeated?
       - The game ends when a player has lost all of his/hers lives. Then if the game only consisted of two players ends and the players can join the new game.
 
-    How does a player "win" a game?
+        How does a player "win" a game?
       - The player wins the game when the opponent(s) have no lives left. The game will then reset and other players will be able to join if there is room.
         
+
+We might decide to change parts of the logic as we develop the game. Some of these logics needs testing before we can make them final.
