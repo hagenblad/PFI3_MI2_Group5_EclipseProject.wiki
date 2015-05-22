@@ -34,11 +34,14 @@ _____________________________________________________
 ![](http://i.imgur.com/DBvaT6C.jpg)
 _____________________________________________________
 
+## Layout specifications
 
 Game Window : X:1000 Y:640
 Game Panel  : X:600 Y:600
 X BORDER    : 400/ 200 på varje sida
 Y BORDER    : 40/ 20 på varje sida
+
+Space between corners and game panel: 6px
 
 
 
