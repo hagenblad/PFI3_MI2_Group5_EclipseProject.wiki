@@ -16,4 +16,4 @@
    - Update the graphics and make a complete profile.
 
 //3. Fix the crashes.
-   - The game crashes on the android system now and then for no reason.
+   - The game crashes on the android system when a player wins the game. 
