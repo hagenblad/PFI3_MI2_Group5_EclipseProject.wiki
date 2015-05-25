@@ -14,5 +14,5 @@
 4. Graphics
    - Update the graphics and make a complete profile.
 
-5. Fix the crashes.
+//3. Fix the crashes.
    - The game crashes on the android system now and then for no reason.
