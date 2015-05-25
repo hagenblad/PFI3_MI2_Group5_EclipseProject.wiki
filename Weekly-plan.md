@@ -1,7 +1,8 @@
-1. Fix the collision of the gamepanel. 
+//1. Fix the collision of the gamepanel. 
+    - The paddles have the wrong collision     with the ball right now.
 
-1.5 Game sequence 
-    - Create a start, idle and end in the android app.
+2. Game sequence 
+    - Create a start, idle and end in the android app and on the main screen.
 
 
 //2. Optimise the fullscreen - pushed this to bugfixing-week.
