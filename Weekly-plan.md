@@ -17,3 +17,12 @@
 
 //3. Fix the crashes.
    - The game crashes on the android system when a player wins the game. 
+
+
+checklist prior to user tests week 22:
+
+* Impliment new collision with ball, paddle and walls.
+
+* Activate walls depending on users connected.
+
+* Fix timer -> make the game delay on restart and game over.
