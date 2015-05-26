@@ -19,7 +19,7 @@
    - The game crashes on the android system when a player wins the game. 
 
 
-checklist prior to user tests week 22:
+**checklist prior to user tests week 22:**
 
 * Impliment new collision with ball, paddle and walls.
 
