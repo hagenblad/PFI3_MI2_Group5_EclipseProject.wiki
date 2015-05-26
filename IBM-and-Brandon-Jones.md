@@ -8,5 +8,5 @@ He has been working on everything from realtime systems and protocols that run o
 ####Questions to Brandon
 
 - What does it mean to be in charge of the European technical field organization for WebSphere?
-    - what does kind of work do you do? 
+    - what kind of work do you do? 
 
