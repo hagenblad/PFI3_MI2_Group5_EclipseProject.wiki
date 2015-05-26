@@ -13,6 +13,7 @@ He has been working on everything from realtime systems and protocols that run o
 - Do you have any tips for our future jobs/educations? 
 - Where do you see the use of software in our dailylife in 10 years?
 
+
    
 
 
