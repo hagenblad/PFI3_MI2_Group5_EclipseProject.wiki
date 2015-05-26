@@ -19,7 +19,7 @@ He has been working on everything from realtime systems and protocols that run o
 - What was your education?
 - Do you have any tips for our future jobs/educations? 
 - Where do you see the use of software in our dailylife in 10 years?
-
+- IBM has in the past invented things for local computers like hard drives, now it seems like the company focuses on clouds and servers. Do yout think the focus will change again?
 
 
    
