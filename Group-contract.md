@@ -4,8 +4,7 @@ Anton B, Manne W, Lorenz F, Felix L, Joel H, Hans L , Victor L.
 
 ### Phone numbers  
 Manne: 072-512 67 77  
-Joel: 073XXXXXXX 
-</br> 
+Joel: 073XXXXXXX  
 Anton: 070XXXXXXX  
 Lorenz: 0762190418  
 Hans: 076 1333494  
